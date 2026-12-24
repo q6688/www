@@ -36,9 +36,9 @@ var PROXY_DOMAINS = [
     "youtube-nocookie.com",
     "android.com",
     "xn--ngstr-lra8j.com",   // Google Play 中国区用的域名
-    "googleapis.cn",
-    "google.cn",
-    "g.cn",
+    //"googleapis.cn",
+   // "google.cn",
+  //  "g.cn",
     "google.com.hk",
     "google.com.tw",
     "google.co.jp",
